@@ -1,0 +1,772 @@
+{
+  "slug": "mongodb",
+  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "engine_version": "0.4.0",
+  "status": "ok",
+  "last_error": null,
+  "last_attempt_at": "2026-11-16T10:28:26.723Z",
+  "snapshot_hash": "sha256:ef61de7e68796ecb4c6ed4d8f6a732b40e0711597dc4c789c6e706af1baf8948",
+  "server_info": {
+    "name": "MongoDB MCP Server",
+    "version": "3.3.0"
+  },
+  "score": {
+    "composite": 88,
+    "categories": {
+      "surface": 85,
+      "naming": 100,
+      "descriptions": 100,
+      "schemas": 68,
+      "annotations": 100,
+      "design": 72
+    }
+  },
+  "token_footprint": {
+    "tokens": 13515,
+    "tokenizer": "o200k_base"
+  },
+  "tool_count": 20,
+  "findings": [
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "aggregate-db",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "aggregate-db",
+      "message": "Parameter \"pipeline\" enumerates its values in prose but declares no enum.",
+      "evidence": "An array of aggregation stages to execute. The first stage must be a database-level aggregation stage (one of `$changeStream`, `$currentOp`, `$documents`, `$listLocalSessions`, `$queryStats`). https://www.mongodb.com/docs/manual/reference/mql/aggregation-stages/#db.aggregate---stages"
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "aggregate",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "collection-indexes",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "collection-schema",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "collection-storage-size",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "count",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "db-stats",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "explain",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "export",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "find",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-collections",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-databases",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/enum-in-prose",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "mongodb-logs",
+      "message": "Parameter \"connectionId\" enumerates its values in prose but declares no enum.",
+      "evidence": "The connection to run the operation against. Use the id returned by one of the connect tools, or \"preconfigured\" to use the connection string the server was configured with."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-collections",
+      "message": "\"list-collections\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-connections",
+      "message": "\"list-connections\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-databases",
+      "message": "\"list-databases\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list-knowledge-sources",
+      "message": "\"list-knowledge-sources\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/overlap-cluster",
+      "severity": "warn",
+      "category": "design",
+      "message": "3 tools have overlapping descriptions (trigram Jaccard up to 0.67) — consolidation candidates.",
+      "evidence": "aggregate-db, aggregate, find"
+    },
+    {
+      "rule_id": "schemas/complexity-budget",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Input schema nests 5 levels deep (budget 3)."
+    },
+    {
+      "rule_id": "schemas/complexity-budget",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Input schema nests 8 levels deep (budget 3)."
+    },
+    {
+      "rule_id": "schemas/complexity-budget",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Input schema uses oneOf/anyOf 3 times (budget 2)."
+    },
+    {
+      "rule_id": "schemas/complexity-budget",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Input schema nests 8 levels deep (budget 3)."
+    },
+    {
+      "rule_id": "schemas/complexity-budget",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Input schema uses oneOf/anyOf 3 times (budget 2)."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate-db",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/pipeline/items — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate-db",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/pipeline/items — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/pipeline/items/anyOf/1 — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/pipeline/items/anyOf/1 — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "count",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/query — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "count",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/query — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/1 — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/1 — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/1/properties/arguments/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/1/properties/arguments/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/1/properties/arguments/properties/projection — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/1/properties/arguments/properties/projection — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/method/items/oneOf/2/properties/arguments/properties/query — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/method/items/oneOf/2/properties/arguments/properties/query — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/exportTarget/items/oneOf/0/properties/arguments/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/exportTarget/items/oneOf/0/properties/arguments/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/exportTarget/items/oneOf/0/properties/arguments/properties/projection — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/exportTarget/items/oneOf/0/properties/arguments/properties/projection — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/0/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/1 — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/1 — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "find",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/filter — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "find",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/filter — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "find",
+      "message": "Bare \"type: object\" with no properties at /inputSchema/properties/projection — the model has nothing to go on."
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "find",
+      "message": "\"additionalProperties: true\" at /inputSchema/properties/projection — accepts arbitrary keys silently."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Parameter \"$vectorSearch\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "aggregate",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"name\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"arguments\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"$vectorSearch\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"name\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"arguments\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"name\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "explain",
+      "message": "Parameter \"arguments\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Parameter \"$vectorSearch\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "export",
+      "message": "Parameter \"limit\" has no description."
+    },
+    {
+      "rule_id": "surface/token-budget",
+      "severity": "warn",
+      "category": "surface",
+      "message": "tools/list footprint is ~13515 tokens (o200k_base, approximate) — above the 10000-token budget. Every conversation pays this before the first user message."
+    },
+    {
+      "rule_id": "design/enum-combination-unencoded",
+      "severity": "info",
+      "category": "design",
+      "message": "Enum [voyage-4, voyage-4-large, voyage-4-lite, voyage-code-3] is shared across 3 tools. If not every combination is valid, the schema cannot express it — encode constraints or document the invalid pairs.",
+      "evidence": "aggregate/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/model; explain/properties/method/items/oneOf/0/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/model; export/properties/exportTarget/items/oneOf/1/properties/arguments/properties/pipeline/items/anyOf/0/properties/$vectorSearch/anyOf/1/properties/model"
+    }
+  ],
+  "tools": [
+    {
+      "name": "aggregate-db",
+      "description_length": 45,
+      "has_annotations": true,
+      "property_count": 4,
+      "required_count": 3,
+      "max_depth": 2,
+      "tokens": 417
+    },
+    {
+      "name": "aggregate",
+      "description_length": 47,
+      "has_annotations": true,
+      "property_count": 5,
+      "required_count": 4,
+      "max_depth": 5,
+      "tokens": 2656
+    },
+    {
+      "name": "collection-indexes",
+      "description_length": 37,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 378
+    },
+    {
+      "name": "collection-schema",
+      "description_length": 36,
+      "has_annotations": true,
+      "property_count": 5,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 301
+    },
+    {
+      "name": "collection-storage-size",
+      "description_length": 31,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 223
+    },
+    {
+      "name": "connect",
+      "description_length": 361,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 283
+    },
+    {
+      "name": "count",
+      "description_length": 122,
+      "has_annotations": true,
+      "property_count": 4,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 281
+    },
+    {
+      "name": "db-stats",
+      "description_length": 66,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 218
+    },
+    {
+      "name": "disconnect",
+      "description_length": 214,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 198
+    },
+    {
+      "name": "explain",
+      "description_length": 118,
+      "has_annotations": true,
+      "property_count": 5,
+      "required_count": 4,
+      "max_depth": 8,
+      "tokens": 3079
+    },
+    {
+      "name": "export",
+      "description_length": 68,
+      "has_annotations": true,
+      "property_count": 6,
+      "required_count": 5,
+      "max_depth": 8,
+      "tokens": 2991
+    },
+    {
+      "name": "find",
+      "description_length": 45,
+      "has_annotations": true,
+      "property_count": 8,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 577
+    },
+    {
+      "name": "list-collections",
+      "description_length": 41,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 237
+    },
+    {
+      "name": "list-connections",
+      "description_length": 207,
+      "has_annotations": true,
+      "property_count": 0,
+      "required_count": 0,
+      "max_depth": 0,
+      "tokens": 283
+    },
+    {
+      "name": "list-databases",
+      "description_length": 43,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 238
+    },
+    {
+      "name": "mongodb-logs",
+      "description_length": 44,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 297
+    },
+    {
+      "name": "atlas-local-list-deployments",
+      "description_length": 36,
+      "has_annotations": true,
+      "property_count": 0,
+      "required_count": 0,
+      "max_depth": 0,
+      "tokens": 198
+    },
+    {
+      "name": "atlas-local-connect-deployment",
+      "description_length": 106,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 212
+    },
+    {
+      "name": "search-knowledge",
+      "description_length": 214,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 3,
+      "tokens": 321
+    },
+    {
+      "name": "list-knowledge-sources",
+      "description_length": 175,
+      "has_annotations": true,
+      "property_count": 0,
+      "required_count": 0,
+      "max_depth": 0,
+      "tokens": 125
+    }
+  ]
+}

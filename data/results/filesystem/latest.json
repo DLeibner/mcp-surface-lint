@@ -1,28 +1,28 @@
 {
   "slug": "filesystem",
-  "scanned_at": "2026-11-09T10:44:28.688Z",
+  "scanned_at": "2026-11-16T10:28:26.723Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-09T10:44:28.688Z",
-  "snapshot_hash": "sha256:0d610691206ba9eaab8f9736ca4310271464f47d430ff71bc36e3f07af95cc54",
+  "last_attempt_at": "2026-11-16T10:28:26.723Z",
+  "snapshot_hash": "sha256:cab966b01b40b3c8be3c4b623d3e06549b70040b31e0fe48da8970763f604644",
   "server_info": {
     "name": "secure-filesystem-server",
-    "version": "2.2.0"
+    "version": "2.3.0"
   },
   "score": {
-    "composite": 96,
+    "composite": 98,
     "categories": {
       "surface": 100,
       "naming": 100,
       "descriptions": 100,
-      "schemas": 89,
+      "schemas": 97,
       "annotations": 100,
-      "design": 84
+      "design": 88
     }
   },
   "token_footprint": {
-    "tokens": 3579,
+    "tokens": 4252,
     "tokenizer": "o200k_base"
   },
   "tool_count": 16,
@@ -56,151 +56,11 @@
       "message": "\"list_allowed_directories\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
     },
     {
-      "rule_id": "design/overlap-cluster",
-      "severity": "warn",
-      "category": "design",
-      "message": "2 tools have overlapping descriptions (trigram Jaccard up to 0.86) — consolidation candidates.",
-      "evidence": "list_directory, list_directory_with_sizes"
-    },
-    {
       "rule_id": "schemas/loose",
       "severity": "warn",
       "category": "schemas",
       "tool_name": "list_allowed_directories",
       "message": "Bare \"type: object\" with no properties at /inputSchema — the model has nothing to go on."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "read_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "read_text_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "read_media_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "write_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "write_file",
-      "message": "Parameter \"content\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "append_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "edit_file",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "edit_file",
-      "message": "Parameter \"edits\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "create_directory",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "list_directory",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "list_directory_with_sizes",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "directory_tree",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "directory_tree",
-      "message": "Parameter \"excludePatterns\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "move_file",
-      "message": "Parameter \"source\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "move_file",
-      "message": "Parameter \"destination\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "search_files",
-      "message": "Parameter \"path\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "search_files",
-      "message": "Parameter \"pattern\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "search_files",
-      "message": "Parameter \"excludePatterns\" has no description."
-    },
-    {
-      "rule_id": "schemas/param-desc-missing",
-      "severity": "warn",
-      "category": "schemas",
-      "tool_name": "get_file_info",
-      "message": "Parameter \"path\" has no description."
     }
   ],
   "tools": [
@@ -211,7 +71,7 @@
       "property_count": 3,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 211
+      "tokens": 237
     },
     {
       "name": "read_text_file",
@@ -220,7 +80,7 @@
       "property_count": 3,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 288
+      "tokens": 314
     },
     {
       "name": "read_media_file",
@@ -229,7 +89,7 @@
       "property_count": 1,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 297
+      "tokens": 330
     },
     {
       "name": "read_multiple_files",
@@ -247,7 +107,7 @@
       "property_count": 2,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 168
+      "tokens": 220
     },
     {
       "name": "append_file",
@@ -256,7 +116,7 @@
       "property_count": 2,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 228
+      "tokens": 262
     },
     {
       "name": "edit_file",
@@ -265,7 +125,7 @@
       "property_count": 3,
       "required_count": 2,
       "max_depth": 3,
-      "tokens": 355
+      "tokens": 412
     },
     {
       "name": "create_directory",
@@ -274,25 +134,25 @@
       "property_count": 1,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 171
+      "tokens": 209
     },
     {
       "name": "list_directory",
-      "description_length": 309,
+      "description_length": 344,
       "has_annotations": true,
       "property_count": 1,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 173
+      "tokens": 216
     },
     {
       "name": "list_directory_with_sizes",
-      "description_length": 323,
+      "description_length": 364,
       "has_annotations": true,
       "property_count": 2,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 208
+      "tokens": 255
     },
     {
       "name": "directory_tree",
@@ -301,7 +161,7 @@
       "property_count": 3,
       "required_count": 1,
       "max_depth": 2,
-      "tokens": 290
+      "tokens": 389
     },
     {
       "name": "move_file",
@@ -310,7 +170,7 @@
       "property_count": 2,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 186
+      "tokens": 248
     },
     {
       "name": "copy_file",
@@ -328,7 +188,7 @@
       "property_count": 3,
       "required_count": 2,
       "max_depth": 2,
-      "tokens": 248
+      "tokens": 377
     },
     {
       "name": "get_file_info",
@@ -337,7 +197,7 @@
       "property_count": 1,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 172
+      "tokens": 199
     },
     {
       "name": "list_allowed_directories",

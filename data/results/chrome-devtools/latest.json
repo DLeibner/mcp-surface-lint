@@ -1,14 +1,14 @@
 {
   "slug": "chrome-devtools",
-  "scanned_at": "2026-10-26T08:21:35.292Z",
+  "scanned_at": "2026-11-16T10:28:26.723Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-10-26T08:21:35.292Z",
-  "snapshot_hash": "sha256:f735aacb51c510929cb160dcc61bca912c37b0224e67d953bc9844e798c644f8",
+  "last_attempt_at": "2026-11-16T10:28:26.723Z",
+  "snapshot_hash": "sha256:0976de9c4c8e1c3bd7910966cc25b10e836b935344733556a256220208e0a688",
   "server_info": {
     "name": "chrome_devtools",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "score": {
     "composite": 97,
@@ -22,10 +22,10 @@
     }
   },
   "token_footprint": {
-    "tokens": 6443,
+    "tokens": 6985,
     "tokenizer": "o200k_base"
   },
-  "tool_count": 32,
+  "tool_count": 33,
   "findings": [
     {
       "rule_id": "design/list-no-limit",
@@ -38,7 +38,14 @@
       "rule_id": "surface/tool-budget",
       "severity": "warn",
       "category": "surface",
-      "message": "Server exposes 32 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
+      "message": "Server exposes 33 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
+    },
+    {
+      "rule_id": "annotations/missing-hints",
+      "severity": "info",
+      "category": "annotations",
+      "tool_name": "set_logpoints",
+      "message": "Mutating tool \"set_logpoints\" has no title — clients show the raw name in confirmation prompts."
     },
     {
       "rule_id": "annotations/missing-hints",
@@ -234,7 +241,7 @@
       "property_count": 5,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 273
+      "tokens": 283
     },
     {
       "name": "performance_stop_trace",
@@ -247,12 +254,12 @@
     },
     {
       "name": "press_key",
-      "description_length": 166,
+      "description_length": 323,
       "has_annotations": true,
       "property_count": 3,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 177
+      "tokens": 214
     },
     {
       "name": "resize_page",
@@ -289,6 +296,15 @@
       "required_count": 1,
       "max_depth": 1,
       "tokens": 112
+    },
+    {
+      "name": "set_logpoints",
+      "description_length": 914,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 2,
+      "tokens": 456
     },
     {
       "name": "take_heapsnapshot",
@@ -342,7 +358,7 @@
       "property_count": 4,
       "required_count": 2,
       "max_depth": 2,
-      "tokens": 220
+      "tokens": 259
     }
   ]
 }
