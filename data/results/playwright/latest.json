@@ -1,40 +1,32 @@
 {
   "slug": "playwright",
-  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "scanned_at": "2026-11-23T11:36:15.771Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-16T10:28:26.723Z",
-  "snapshot_hash": "sha256:145325ce6ab4f4911ba8543be10d3d98869269a38fa8b0a7688cfa2bdf771f3f",
+  "last_attempt_at": "2026-11-23T11:36:15.771Z",
+  "snapshot_hash": "sha256:5f561b652be74a14ee6690885c66d8f7ce29058768b49824ea557050e1ceee0c",
   "server_info": {
     "name": "Playwright",
-    "version": "1.66.0-alpha-2026-11-09"
+    "version": "1.66.0-alpha-2026-11-18"
   },
   "score": {
     "composite": 96,
     "categories": {
       "surface": 85,
       "naming": 100,
-      "descriptions": 91,
+      "descriptions": 94,
       "schemas": 97,
       "annotations": 100,
       "design": 100
     }
   },
   "token_footprint": {
-    "tokens": 4568,
+    "tokens": 4572,
     "tokenizer": "o200k_base"
   },
   "tool_count": 25,
   "findings": [
-    {
-      "rule_id": "descriptions/too-short",
-      "severity": "warn",
-      "category": "descriptions",
-      "tool_name": "browser_close",
-      "message": "Description is 14 chars (minimum 20) — too short to disambiguate.",
-      "evidence": "Close the page"
-    },
     {
       "rule_id": "descriptions/too-short",
       "severity": "warn",
@@ -68,12 +60,12 @@
   "tools": [
     {
       "name": "browser_close",
-      "description_length": 14,
+      "description_length": 36,
       "has_annotations": true,
       "property_count": 0,
       "required_count": 0,
       "max_depth": 0,
-      "tokens": 70
+      "tokens": 74
     },
     {
       "name": "browser_resize",
