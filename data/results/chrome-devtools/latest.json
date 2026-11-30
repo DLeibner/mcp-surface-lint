@@ -1,14 +1,14 @@
 {
   "slug": "chrome-devtools",
-  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "scanned_at": "2026-11-30T12:45:23.652Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-16T10:28:26.723Z",
-  "snapshot_hash": "sha256:0976de9c4c8e1c3bd7910966cc25b10e836b935344733556a256220208e0a688",
+  "last_attempt_at": "2026-11-30T12:45:23.652Z",
+  "snapshot_hash": "sha256:71bd4952ccacf30d6560f79c4cb182f30c3e9d3f58ec4a8e384b495813a2f94b",
   "server_info": {
     "name": "chrome_devtools",
-    "version": "1.13.0"
+    "version": "1.14.0"
   },
   "score": {
     "composite": 97,
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 6985,
+    "tokens": 7156,
     "tokenizer": "o200k_base"
   },
   "tool_count": 33,
@@ -137,12 +137,12 @@
     },
     {
       "name": "get_css_styles",
-      "description_length": 608,
+      "description_length": 1124,
       "has_annotations": true,
-      "property_count": 4,
+      "property_count": 5,
       "required_count": 2,
-      "max_depth": 1,
-      "tokens": 315
+      "max_depth": 2,
+      "tokens": 466
     },
     {
       "name": "get_network_request",
@@ -184,10 +184,10 @@
       "name": "list_console_messages",
       "description_length": 72,
       "has_annotations": true,
-      "property_count": 7,
+      "property_count": 6,
       "required_count": 1,
       "max_depth": 2,
-      "tokens": 347
+      "tokens": 320
     },
     {
       "name": "list_network_requests",
@@ -263,12 +263,12 @@
     },
     {
       "name": "resize_page",
-      "description_length": 66,
+      "description_length": 152,
       "has_annotations": true,
       "property_count": 3,
       "required_count": 3,
       "max_depth": 1,
-      "tokens": 139
+      "tokens": 151
     },
     {
       "name": "screencast_start",
@@ -319,10 +319,10 @@
       "name": "take_screenshot",
       "description_length": 41,
       "has_annotations": true,
-      "property_count": 6,
+      "property_count": 7,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 262
+      "tokens": 297
     },
     {
       "name": "take_snapshot",

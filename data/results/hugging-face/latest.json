@@ -1,14 +1,14 @@
 {
   "slug": "hugging-face",
-  "scanned_at": "2026-11-09T10:44:28.688Z",
+  "scanned_at": "2026-11-30T12:45:23.652Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-09T10:44:28.688Z",
-  "snapshot_hash": "sha256:3914c0d3dfd925066ad9f3d653446fcdfbf1d28ff689d7092e8d03876f59c3f4",
+  "last_attempt_at": "2026-11-30T12:45:23.652Z",
+  "snapshot_hash": "sha256:47d5f60862ca7e479a259501b6cb9d33093cdbc2285da29e6ca8ac20db0fe792",
   "server_info": {
     "name": "huggingface.co/mcp",
-    "version": "0.4.33"
+    "version": "0.5.1"
   },
   "score": {
     "composite": 98,
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 5174,
+    "tokens": 5180,
     "tokenizer": "o200k_base"
   },
   "tool_count": 4,
@@ -98,7 +98,7 @@
       "property_count": 1,
       "required_count": 1,
       "max_depth": 4,
-      "tokens": 2376
+      "tokens": 2382
     }
   ]
 }

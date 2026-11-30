@@ -1,14 +1,14 @@
 {
   "slug": "exa",
-  "scanned_at": "2026-10-19T08:21:14.695Z",
+  "scanned_at": "2026-11-30T12:45:23.652Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-10-19T08:21:14.695Z",
-  "snapshot_hash": "sha256:f7de8833772a4a7f0dab1c76291b2f87401c6e7d543f644028337894a954dbb7",
+  "last_attempt_at": "2026-11-30T12:45:23.652Z",
+  "snapshot_hash": "sha256:b3539128fb76282f20ce03a6d00aa13fb4514b2b1f2620636c2fa4f6a6aff21d",
   "server_info": {
     "name": "exa-search-server",
-    "version": "3.5.0"
+    "version": "3.6.0"
   },
   "score": {
     "composite": 100,
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 549,
+    "tokens": 526,
     "tokenizer": "o200k_base"
   },
   "tool_count": 2,
@@ -35,7 +35,7 @@
       "property_count": 3,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 346
+      "tokens": 334
     },
     {
       "name": "web_fetch_exa",
@@ -44,7 +44,7 @@
       "property_count": 2,
       "required_count": 1,
       "max_depth": 2,
-      "tokens": 201
+      "tokens": 190
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "slug": "supabase",
-  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "scanned_at": "2026-11-30T12:45:23.652Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-16T10:28:26.723Z",
-  "snapshot_hash": "sha256:404286418df662c752dc604c1d62c0983c4fbc8abac2186949ec9086b104b434",
+  "last_attempt_at": "2026-11-30T12:45:23.652Z",
+  "snapshot_hash": "sha256:e910d7d673c0adf28ce7db4d02a8ba5c900602d217c9ac3cb1698f5b6cd826ba",
   "server_info": {
     "name": "supabase",
-    "version": "0.17.0"
+    "version": "0.21.0"
   },
   "score": {
     "composite": 93,
@@ -22,10 +22,10 @@
     }
   },
   "token_footprint": {
-    "tokens": 4409,
+    "tokens": 4660,
     "tokenizer": "o200k_base"
   },
-  "tool_count": 22,
+  "tool_count": 23,
   "findings": [
     {
       "rule_id": "descriptions/too-long",
@@ -178,6 +178,20 @@
       "rule_id": "schemas/param-desc-missing",
       "severity": "warn",
       "category": "schemas",
+      "tool_name": "get_issues",
+      "message": "Parameter \"project_id\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "get_issues",
+      "message": "Parameter \"type\" has no description."
+    },
+    {
+      "rule_id": "schemas/param-desc-missing",
+      "severity": "warn",
+      "category": "schemas",
       "tool_name": "get_advisors",
       "message": "Parameter \"project_id\" has no description."
     },
@@ -255,7 +269,7 @@
       "rule_id": "surface/tool-budget",
       "severity": "warn",
       "category": "surface",
-      "message": "Server exposes 22 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
+      "message": "Server exposes 23 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
     },
     {
       "rule_id": "design/enum-combination-unencoded",
@@ -383,13 +397,22 @@
       "tokens": 863
     },
     {
+      "name": "get_issues",
+      "description_length": 313,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 3,
+      "max_depth": 1,
+      "tokens": 212
+    },
+    {
       "name": "get_advisors",
-      "description_length": 401,
+      "description_length": 324,
       "has_annotations": true,
       "property_count": 2,
       "required_count": 2,
       "max_depth": 1,
-      "tokens": 186
+      "tokens": 173
     },
     {
       "name": "get_project_url",
@@ -413,10 +436,10 @@
       "name": "generate_typescript_types",
       "description_length": 41,
       "has_annotations": true,
-      "property_count": 1,
+      "property_count": 2,
       "required_count": 1,
-      "max_depth": 1,
-      "tokens": 95
+      "max_depth": 2,
+      "tokens": 147
     },
     {
       "name": "list_edge_functions",
