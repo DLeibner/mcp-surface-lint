@@ -1,14 +1,14 @@
 {
   "slug": "memory",
-  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "scanned_at": "2026-12-07T12:29:04.215Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-16T10:28:26.723Z",
-  "snapshot_hash": "sha256:c2ad5ee076135ea33d8da5f638a9d895906376a0f773a0fe87649cf53e907d6a",
+  "last_attempt_at": "2026-12-07T12:29:04.215Z",
+  "snapshot_hash": "sha256:52f3a0625dc820fd699799ef8001ff0bd0b96ffd20f234c59bb2f2c40e5d82f5",
   "server_info": {
     "name": "memory-server",
-    "version": "2.1.1"
+    "version": "2.2.3"
   },
   "score": {
     "composite": 98,
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 3280,
+    "tokens": 3398,
     "tokenizer": "o200k_base"
   },
   "tool_count": 9,
@@ -69,12 +69,12 @@
     },
     {
       "name": "create_relations",
-      "description_length": 106,
+      "description_length": 259,
       "has_annotations": true,
       "property_count": 1,
       "required_count": 1,
       "max_depth": 3,
-      "tokens": 313
+      "tokens": 431
     },
     {
       "name": "add_observations",

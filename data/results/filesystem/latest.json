@@ -1,14 +1,14 @@
 {
   "slug": "filesystem",
-  "scanned_at": "2026-11-16T10:28:26.723Z",
+  "scanned_at": "2026-12-07T12:29:04.215Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-16T10:28:26.723Z",
-  "snapshot_hash": "sha256:cab966b01b40b3c8be3c4b623d3e06549b70040b31e0fe48da8970763f604644",
+  "last_attempt_at": "2026-12-07T12:29:04.215Z",
+  "snapshot_hash": "sha256:c39ce6d72dcc6c766cbb44e798c22d9f8bcebdff6d8a14c50ed7e1ff66e01313",
   "server_info": {
     "name": "secure-filesystem-server",
-    "version": "2.3.0"
+    "version": "2.4.2"
   },
   "score": {
     "composite": 98,
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 4252,
+    "tokens": 4313,
     "tokenizer": "o200k_base"
   },
   "tool_count": 16,
@@ -125,7 +125,7 @@
       "property_count": 3,
       "required_count": 2,
       "max_depth": 3,
-      "tokens": 412
+      "tokens": 473
     },
     {
       "name": "create_directory",

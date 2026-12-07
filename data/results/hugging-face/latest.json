@@ -1,14 +1,14 @@
 {
   "slug": "hugging-face",
-  "scanned_at": "2026-11-30T12:45:23.652Z",
+  "scanned_at": "2026-12-07T12:29:04.215Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-30T12:45:23.652Z",
-  "snapshot_hash": "sha256:47d5f60862ca7e479a259501b6cb9d33093cdbc2285da29e6ca8ac20db0fe792",
+  "last_attempt_at": "2026-12-07T12:29:04.215Z",
+  "snapshot_hash": "sha256:71d9b9337e979f75eb51e1515b49ca8dd590cf52eb7d7ac483f9fb0c70d370ec",
   "server_info": {
-    "name": "huggingface.co/mcp",
-    "version": "0.5.1"
+    "name": "co.huggingface/mcp",
+    "version": "0.5.4"
   },
   "score": {
     "composite": 98,
@@ -22,10 +22,10 @@
     }
   },
   "token_footprint": {
-    "tokens": 5180,
+    "tokens": 4804,
     "tokenizer": "o200k_base"
   },
-  "tool_count": 4,
+  "tool_count": 3,
   "findings": [
     {
       "rule_id": "descriptions/too-long",
@@ -71,16 +71,7 @@
       "property_count": 0,
       "required_count": 0,
       "max_depth": 0,
-      "tokens": 1940
-    },
-    {
-      "name": "hub_repo_search",
-      "description_length": 266,
-      "has_annotations": true,
-      "property_count": 6,
-      "required_count": 0,
-      "max_depth": 2,
-      "tokens": 380
+      "tokens": 1944
     },
     {
       "name": "hub_repo_details",
