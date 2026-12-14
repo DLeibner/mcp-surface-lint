@@ -1,0 +1,65 @@
+{
+  "slug": "context7",
+  "scanned_at": "2026-12-14T18:18:10.103Z",
+  "engine_version": "0.4.0",
+  "status": "ok",
+  "last_error": null,
+  "last_attempt_at": "2026-12-14T18:18:10.103Z",
+  "snapshot_hash": "sha256:999171f3a114265c93f31a861338bc3815852f6ac4a7402aa90b572384abeb22",
+  "server_info": {
+    "name": "Context7",
+    "version": "4.9.9"
+  },
+  "score": {
+    "composite": 99,
+    "categories": {
+      "surface": 100,
+      "naming": 100,
+      "descriptions": 97,
+      "schemas": 100,
+      "annotations": 100,
+      "design": 97
+    }
+  },
+  "token_footprint": {
+    "tokens": 1322,
+    "tokenizer": "o200k_base"
+  },
+  "tool_count": 2,
+  "findings": [
+    {
+      "rule_id": "descriptions/too-long",
+      "severity": "warn",
+      "category": "descriptions",
+      "tool_name": "resolve-library-id",
+      "message": "Description is 1864 chars (maximum 1500) — move detail into parameter descriptions."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "query-docs",
+      "message": "\"query-docs\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    }
+  ],
+  "tools": [
+    {
+      "name": "resolve-library-id",
+      "description_length": 1864,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 638
+    },
+    {
+      "name": "query-docs",
+      "description_length": 1055,
+      "has_annotations": true,
+      "property_count": 4,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 682
+    }
+  ]
+}

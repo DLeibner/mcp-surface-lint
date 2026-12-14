@@ -1,11 +1,11 @@
 {
   "slug": "microsoft-learn",
-  "scanned_at": "2026-09-28T09:13:17.638Z",
+  "scanned_at": "2026-12-14T18:18:10.103Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-09-28T09:13:17.638Z",
-  "snapshot_hash": "sha256:d4e051796ba6dfbd4e1f7900c663af1ea92e2dfac94b4f3e490e83ff989f925f",
+  "last_attempt_at": "2026-12-14T18:18:10.103Z",
+  "snapshot_hash": "sha256:fb1934cd158a0a23eb10813cb2e94e74623f0dc618e25635eafaa2a50bec7d17",
   "server_info": {
     "name": "Microsoft Learn MCP Server",
     "version": "1.0.0"
@@ -22,7 +22,7 @@
     }
   },
   "token_footprint": {
-    "tokens": 973,
+    "tokens": 979,
     "tokenizer": "o200k_base"
   },
   "tool_count": 3,
@@ -43,16 +43,7 @@
       "property_count": 1,
       "required_count": 0,
       "max_depth": 1,
-      "tokens": 298
-    },
-    {
-      "name": "microsoft_code_sample_search",
-      "description_length": 894,
-      "has_annotations": true,
-      "property_count": 2,
-      "required_count": 1,
-      "max_depth": 1,
-      "tokens": 396
+      "tokens": 301
     },
     {
       "name": "microsoft_docs_fetch",
@@ -62,6 +53,15 @@
       "required_count": 1,
       "max_depth": 1,
       "tokens": 277
+    },
+    {
+      "name": "microsoft_code_sample_search",
+      "description_length": 894,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 399
     }
   ]
 }

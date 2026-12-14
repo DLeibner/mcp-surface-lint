@@ -1,14 +1,14 @@
 {
   "slug": "chrome-devtools",
-  "scanned_at": "2026-11-30T12:45:23.652Z",
+  "scanned_at": "2026-12-14T18:18:10.103Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-11-30T12:45:23.652Z",
-  "snapshot_hash": "sha256:71bd4952ccacf30d6560f79c4cb182f30c3e9d3f58ec4a8e384b495813a2f94b",
+  "last_attempt_at": "2026-12-14T18:18:10.103Z",
+  "snapshot_hash": "sha256:9fee258b682b2987f3f7a8eedf2cf6eb25ab3fcc25ee625b2e280f4267b87dd2",
   "server_info": {
     "name": "chrome_devtools",
-    "version": "1.14.0"
+    "version": "1.16.0"
   },
   "score": {
     "composite": 97,
@@ -22,10 +22,10 @@
     }
   },
   "token_footprint": {
-    "tokens": 7156,
+    "tokens": 7849,
     "tokenizer": "o200k_base"
   },
-  "tool_count": 33,
+  "tool_count": 37,
   "findings": [
     {
       "rule_id": "design/list-no-limit",
@@ -38,7 +38,7 @@
       "rule_id": "surface/tool-budget",
       "severity": "warn",
       "category": "surface",
-      "message": "Server exposes 33 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
+      "message": "Server exposes 37 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
     },
     {
       "rule_id": "annotations/missing-hints",
@@ -145,6 +145,15 @@
       "tokens": 466
     },
     {
+      "name": "get_devtools_comments",
+      "description_length": 183,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 229
+    },
+    {
       "name": "get_network_request",
       "description_length": 246,
       "has_annotations": true,
@@ -226,6 +235,15 @@
       "tokens": 224
     },
     {
+      "name": "open_devtools",
+      "description_length": 45,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 81
+    },
+    {
       "name": "performance_analyze_insight",
       "description_length": 144,
       "has_annotations": true,
@@ -269,6 +287,24 @@
       "required_count": 3,
       "max_depth": 1,
       "tokens": 151
+    },
+    {
+      "name": "resolve_devtools_comment",
+      "description_length": 75,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 145
+    },
+    {
+      "name": "reveal_in_devtools",
+      "description_length": 143,
+      "has_annotations": true,
+      "property_count": 4,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 173
     },
     {
       "name": "screencast_start",
@@ -328,10 +364,10 @@
       "name": "take_snapshot",
       "description_length": 302,
       "has_annotations": true,
-      "property_count": 3,
+      "property_count": 4,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 197
+      "tokens": 262
     },
     {
       "name": "type_text",
