@@ -1,0 +1,41 @@
+{
+  "slug": "fetch",
+  "scanned_at": "2026-12-21T09:57:39.694Z",
+  "engine_version": "0.4.0",
+  "status": "ok",
+  "last_error": null,
+  "last_attempt_at": "2026-12-21T09:57:39.694Z",
+  "snapshot_hash": "sha256:bd34824630509bcdd7628a0a2c38447dacf7ad2f0c05412031cfe91adb682f7c",
+  "server_info": {
+    "name": "mcp-fetch",
+    "version": "2026.12.18"
+  },
+  "score": {
+    "composite": 100,
+    "categories": {
+      "surface": 100,
+      "naming": 100,
+      "descriptions": 100,
+      "schemas": 100,
+      "annotations": 100,
+      "design": 100
+    }
+  },
+  "token_footprint": {
+    "tokens": 318,
+    "tokenizer": "o200k_base"
+  },
+  "tool_count": 1,
+  "findings": [],
+  "tools": [
+    {
+      "name": "fetch",
+      "description_length": 307,
+      "has_annotations": true,
+      "property_count": 5,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 316
+    }
+  ]
+}

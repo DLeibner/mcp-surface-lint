@@ -1,14 +1,14 @@
 {
   "slug": "chrome-devtools",
-  "scanned_at": "2026-12-14T18:18:10.103Z",
+  "scanned_at": "2026-12-21T09:57:39.694Z",
   "engine_version": "0.4.0",
   "status": "ok",
   "last_error": null,
-  "last_attempt_at": "2026-12-14T18:18:10.103Z",
-  "snapshot_hash": "sha256:9fee258b682b2987f3f7a8eedf2cf6eb25ab3fcc25ee625b2e280f4267b87dd2",
+  "last_attempt_at": "2026-12-21T09:57:39.694Z",
+  "snapshot_hash": "sha256:45c92912d6496959e2fbf94a0a6177bcc824bacbc3e38142693ced7a6cb85e87",
   "server_info": {
     "name": "chrome_devtools",
-    "version": "1.16.0"
+    "version": "1.17.0"
   },
   "score": {
     "composite": 97,
@@ -22,10 +22,10 @@
     }
   },
   "token_footprint": {
-    "tokens": 7849,
+    "tokens": 8201,
     "tokenizer": "o200k_base"
   },
-  "tool_count": 37,
+  "tool_count": 38,
   "findings": [
     {
       "rule_id": "design/list-no-limit",
@@ -38,7 +38,7 @@
       "rule_id": "surface/tool-budget",
       "severity": "warn",
       "category": "surface",
-      "message": "Server exposes 37 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
+      "message": "Server exposes 38 tools (warn threshold 20 exceeded). Consider consolidating into fewer intent-shaped tools."
     },
     {
       "rule_id": "annotations/missing-hints",
@@ -244,6 +244,15 @@
       "tokens": 81
     },
     {
+      "name": "performance_analyze_custom_track",
+      "description_length": 345,
+      "has_annotations": true,
+      "property_count": 7,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 322
+    },
+    {
       "name": "performance_analyze_insight",
       "description_length": 144,
       "has_annotations": true,
@@ -308,12 +317,12 @@
     },
     {
       "name": "screencast_start",
-      "description_length": 57,
+      "description_length": 110,
       "has_annotations": true,
-      "property_count": 2,
+      "property_count": 3,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 116
+      "tokens": 211
     },
     {
       "name": "screencast_stop",
@@ -364,10 +373,10 @@
       "name": "take_snapshot",
       "description_length": 302,
       "has_annotations": true,
-      "property_count": 4,
+      "property_count": 3,
       "required_count": 1,
       "max_depth": 1,
-      "tokens": 262
+      "tokens": 197
     },
     {
       "name": "type_text",

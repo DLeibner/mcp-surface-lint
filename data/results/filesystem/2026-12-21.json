@@ -1,0 +1,258 @@
+{
+  "slug": "filesystem",
+  "scanned_at": "2026-12-21T09:57:39.694Z",
+  "engine_version": "0.4.0",
+  "status": "ok",
+  "last_error": null,
+  "last_attempt_at": "2026-12-21T09:57:39.694Z",
+  "snapshot_hash": "sha256:3b00d59a2875e2745aff4582e957176042f3e4aa651ebb675167d53b2c32e3b0",
+  "server_info": {
+    "name": "secure-filesystem-server",
+    "version": "2.5.0"
+  },
+  "score": {
+    "composite": 95,
+    "categories": {
+      "surface": 100,
+      "naming": 100,
+      "descriptions": 100,
+      "schemas": 97,
+      "annotations": 100,
+      "design": 72
+    }
+  },
+  "token_footprint": {
+    "tokens": 4921,
+    "tokenizer": "o200k_base"
+  },
+  "tool_count": 18,
+  "findings": [
+    {
+      "rule_id": "design/crud-mirror",
+      "severity": "warn",
+      "category": "design",
+      "message": "CRUD mirror over \"file\": 3 tools spanning 3 verb classes — one-tool-per-endpoint shape. Consider a workflow-shaped consolidation.",
+      "evidence": "read_file, edit_file, delete_file"
+    },
+    {
+      "rule_id": "design/crud-mirror",
+      "severity": "warn",
+      "category": "design",
+      "message": "CRUD mirror over \"directory\": 3 tools spanning 3 verb classes — one-tool-per-endpoint shape. Consider a workflow-shaped consolidation.",
+      "evidence": "create_directory, list_directory, delete_directory"
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list_directory",
+      "message": "\"list_directory\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list_directory_with_sizes",
+      "message": "\"list_directory_with_sizes\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "search_files",
+      "message": "\"search_files\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/list-no-limit",
+      "severity": "warn",
+      "category": "design",
+      "tool_name": "list_allowed_directories",
+      "message": "\"list_allowed_directories\" implies list/search output but has no limit or pagination parameter — result size is unbounded."
+    },
+    {
+      "rule_id": "design/overlap-cluster",
+      "severity": "warn",
+      "category": "design",
+      "message": "2 tools have overlapping descriptions (trigram Jaccard up to 0.57) — consolidation candidates.",
+      "evidence": "list_directory, list_directory_with_sizes"
+    },
+    {
+      "rule_id": "design/overlap-cluster",
+      "severity": "warn",
+      "category": "design",
+      "message": "2 tools have overlapping descriptions (trigram Jaccard up to 0.70) — consolidation candidates.",
+      "evidence": "delete_file, delete_directory"
+    },
+    {
+      "rule_id": "schemas/loose",
+      "severity": "warn",
+      "category": "schemas",
+      "tool_name": "list_allowed_directories",
+      "message": "Bare \"type: object\" with no properties at /inputSchema — the model has nothing to go on."
+    }
+  ],
+  "tools": [
+    {
+      "name": "read_file",
+      "description_length": 91,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 240
+    },
+    {
+      "name": "read_text_file",
+      "description_length": 601,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 355
+    },
+    {
+      "name": "read_media_file",
+      "description_length": 467,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 378
+    },
+    {
+      "name": "read_multiple_files",
+      "description_length": 324,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 2,
+      "tokens": 218
+    },
+    {
+      "name": "write_file",
+      "description_length": 228,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 220
+    },
+    {
+      "name": "append_file",
+      "description_length": 316,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 262
+    },
+    {
+      "name": "edit_file",
+      "description_length": 769,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 2,
+      "max_depth": 3,
+      "tokens": 491
+    },
+    {
+      "name": "create_directory",
+      "description_length": 310,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 209
+    },
+    {
+      "name": "list_directory",
+      "description_length": 449,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 240
+    },
+    {
+      "name": "list_directory_with_sizes",
+      "description_length": 469,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 279
+    },
+    {
+      "name": "directory_tree",
+      "description_length": 474,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 1,
+      "max_depth": 2,
+      "tokens": 389
+    },
+    {
+      "name": "move_file",
+      "description_length": 325,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 248
+    },
+    {
+      "name": "copy_file",
+      "description_length": 318,
+      "has_annotations": true,
+      "property_count": 2,
+      "required_count": 2,
+      "max_depth": 1,
+      "tokens": 208
+    },
+    {
+      "name": "delete_file",
+      "description_length": 378,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 223
+    },
+    {
+      "name": "delete_directory",
+      "description_length": 422,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 227
+    },
+    {
+      "name": "search_files",
+      "description_length": 473,
+      "has_annotations": true,
+      "property_count": 3,
+      "required_count": 2,
+      "max_depth": 2,
+      "tokens": 377
+    },
+    {
+      "name": "get_file_info",
+      "description_length": 312,
+      "has_annotations": true,
+      "property_count": 1,
+      "required_count": 1,
+      "max_depth": 1,
+      "tokens": 199
+    },
+    {
+      "name": "list_allowed_directories",
+      "description_length": 248,
+      "has_annotations": true,
+      "property_count": 0,
+      "required_count": 0,
+      "max_depth": 0,
+      "tokens": 156
+    }
+  ]
+}
